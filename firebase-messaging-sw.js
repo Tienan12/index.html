@@ -2,12 +2,12 @@ importScripts("https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js
 importScripts("https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging-compat.js");
 
 firebase.initializeApp({
-  apiKey: "API_KEY_CUA_BAN",
+  apiKey: "AIzaSyDEwXz_yeFdkE5UZ3vjOTZGgrAnIIp5Swk",
   authDomain: "wfan1-9e8f6.firebaseapp.com",
   projectId: "wfan1-9e8f6",
   storageBucket: "wfan1-9e8f6.firebasestorage.app",
-  messagingSenderId: "MESSAGING_SENDER_ID_CUA_BAN",
-  appId: "APP_ID_CUA_BAN"
+  messagingSenderId: "966061759521",
+  appId: "1:966061759521:web:e0951be6fe248669955760"
 });
 
 const messaging = firebase.messaging();
